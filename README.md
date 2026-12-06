@@ -1,5 +1,6 @@
 ## The Creativity Books: A Creativity Push
-A new way to experience quotes. Reimagining classic literature. Ira Books Publishing presents Joycean and Shakespearean verse quotes in 360° spiral-bound editions designed for effortless reading and margin notes. Three titles currently available:
+A new way to experience quotes. Reimagine classic literature. Crafted in Bulgaria by Ira Books Publishing, Joycean and Shakespearean language in 360° spiral-bound editions designed for effortless reading and margin notes.\
+Three titles currently available:
 
 <br />
 Book 1:
