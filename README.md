@@ -1,6 +1,5 @@
 ## The Creativity Books: A Creativity Push
-Reimagine classic literature. Ira Books Publishing offers Joycean language and Shakespearean language in 360° spiral-bound editions designed for text exploration.\
-Three titles currently available:
+Reimagine classic literature. Ira Books Publishing offers Joycean language and Shakespearean language in spiral-bound editions designed for text exploration. Three titles currently available:
 
 <br />
 Book 1:
