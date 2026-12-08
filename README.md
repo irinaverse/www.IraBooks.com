@@ -1,5 +1,5 @@
 ## The Creativity Books: A Creativity Push
-Reimagine classic literature: A new way to experience quotes. Bulgarian Ira Books Publishing offers Joycean language and Shakespearean language in spiral-bound editions designed for text exploration. Three titles currently available:
+A new way to experience quotes. Bulgarian Ira Books Publishing offers Joycean language and Shakespearean language in spiral-bound editions designed for text exploration. Three titles currently available:
 
 <br />
 Book 1:
